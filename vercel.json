@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/proxy/:path*",
+      "destination": "https://card.gift/:path*"
+    },
+    {
+      "source": "/gift",
+      "destination": "https://card.gift/product/go-to-visa-gift-card/configure?cardType=digital&cardValue=150"
+    }
+  ]
+}
